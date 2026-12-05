@@ -23,8 +23,8 @@ The application also provides a REST API for interacting with student records an
 
 - Python
 - Django 5.1
-- Django REST Framework
 - SQLite3
+- Django REST Framework
 - Pytest
 - pytest-django
 - Travis CI
